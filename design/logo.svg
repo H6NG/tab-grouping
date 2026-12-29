@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Edges sit on multiples of 4, so they stay sharp at 32, 64 and 128 pixels. -->
+  <linearGradient id="blue" x2="0" y2="1">
+    <stop stop-color="#2f74dc"/>
+    <stop offset="1" stop-color="#1a52a8"/>
+  </linearGradient>
+  <rect width="128" height="128" rx="28" fill="url(#blue)"/>
+  <path d="M84 60V36a8 8 0 0 1 8-8h8a8 8 0 0 1 8 8v24z" fill="#ff8bcb"/>
+  <path d="M52 60V36a8 8 0 0 1 8-8h8a8 8 0 0 1 8 8v24z" fill="#fdd663"/>
+  <path d="M28 28h8a8 8 0 0 1 8 8v16h56a8 8 0 0 1 8 8v32a8 8 0 0 1-8 8H28a8 8 0 0 1-8-8V36a8 8 0 0 1 8-8z" fill="#fff"/>
+</svg>

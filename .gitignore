@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.wxt/
+test-results/
+playwright-report/
+.DS_Store
+
+# Private: exported tab lists and keys must never reach GitHub
+tab-list-*.json
+exports/
+.env
+.env.*
+*.pem
