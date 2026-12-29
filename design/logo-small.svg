@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- For 16 pixels only: every edge sits on a whole pixel. -->
+  <rect width="16" height="16" rx="3.5" fill="#2563c4"/>
+  <path d="M11 3h2v4h-2z" fill="#ff8bcb"/>
+  <path d="M7 3h2v4H7z" fill="#fdd663"/>
+  <path d="M3 3h2v3h8v7H3z" fill="#fff"/>
+</svg>
